@@ -1,4 +1,30 @@
-.container {
-    margin: 20px;
-    background-color: green;
+:root {
+    --bg-dim: #232634;
+    --bg: #303446;
+    --bg-light: #414559;
+
+    --text: #c6d0f5;
+
+}
+
+:root {
+    --default-margin: 20px;
+    --default-spacing: 15px;
+}
+
+body {
+    background-color: var(--bg-dim);
+    color: var(--text);
+}
+
+.main-container {
+    margin: var(--default-margin);
+    padding: var(--default-spacing);
+    border-radius: 10px;
+    box-shadow: inset 0px 0px 5px black;
+    background-color: var(--bg);
+}
+
+#page-title {
+    margin: 0px;
 }
